@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and generated artifacts (do not commit unless licensing permits)
+data/
+datasets/
+models/
+artifacts/
+*.pth
+*.pt
+*.pkl
+*.npy
+*.npz
+*.h5
+*.ckpt
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

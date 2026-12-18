@@ -1,0 +1,41 @@
+# Core data handling and visualisation
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+wordcloud
+
+# NLP and text processing
+nltk
+contractions
+emoji
+spacy
+beautifulsoup4
+pyspellchecker
+wordsegment
+gensim
+sentence-transformers
+
+# Machine learning and feature engineering
+scikit-learn
+imbalanced-learn
+xgboost
+scikit-optimize
+optuna
+
+# Topic modelling and datasets
+gdown
+pyLDAvis
+datasets
+evaluate
+
+# Deep learning and transformer models
+# Install a PyTorch build compatible with your CPU/CUDA environment.
+torch
+torchvision
+transformers
+
+# Utilities
+joblib
+tqdm
